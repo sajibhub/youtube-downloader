@@ -1,0 +1,36 @@
+{
+  "name": "youtube-downloader",
+  "version": "1.0.0",
+  "description": "A Node.js backend service for streaming and downloading YouTube videos using ytdl-core",
+  "author": "MOHAMMAD SAJIB",
+  "license": "ISC",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [
+    "youtube",
+    "downloader",
+    "streaming",
+    "nodejs",
+    "express",
+    "ytdl-core",
+    "api"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sajibhub/youtube-downloader"
+  },
+  "bugs": {
+    "url": "https://github.com/sajibhub/youtube-downloader/issues"
+  },
+  "homepage": "https://github.com/sajibhub/youtube-downloader#readme",
+  "dependencies": {
+    "compression": "^1.8.1",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "node-cache": "^5.1.2"
+  }
+}
